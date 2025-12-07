@@ -6,3 +6,10 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 3. Apa tujuan penggunaan keyword "implements" pada sebuah class?
 4. Apakah sebuah class dapat mengimplementasikan lebih dari satu interface? Jelaskan dan berikan contoh sederhana.
 5. Jika sebuah class mengimplementasikan interface, apa yang terjadi jika class tersebut tidak mengimplementasikan semua method dari interface tersebut?
+
+Jawaban:
+1. Interface hanya berisi deklarasi method sebagai kontrak tanpa implementasi dan tidak bisa langsung dibuat objek. Sebaliknya, class biasa memiliki atribut, berisi logika di dalam method, serta dapat diinstansiasi menggunakan kata kunci new.
+2. Interface tidak menyediakan implementasi method karena fungsinya hanya menetapkan daftar method yang wajib dimiliki suatu class, bukan mengatur bagaimana cara kerjanya. Implementasi logika sepenuhnya dilakukan di class yang menggunakannya.
+3. Keyword implements digunakan untuk menyatakan bahwa sebuah class berkomitmen mengikuti aturan yang ditetapkan oleh sebuah interface. Dengan ini, class tersebut wajib mengisi seluruh method yang didefinisikan di dalam interface dan bisa diperlakukan sebagai tipe interface tersebut.
+4. Sebuah class dapat mengimplementasikan lebih dari satu interface. Contoh sederhana: public class Report implements Printable, Exportable { ... } Hal ini memungkinkan satu class memiliki banyak kemampuan sekaligus melalui berbagai kontrak interface.
+5. Jika sebuah class mengimplementasikan interface tetapi tidak menyediakan implementasi untuk semua method, maka akan terjadi error saat proses kompilasi. Program tidak akan bisa dijalankan sampai semua method dari interface tersebut diimplementasikan dengan lengkap.
